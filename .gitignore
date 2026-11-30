@@ -1,7 +1,25 @@
 
+# API keys and secret credentials
 .env
-.venv/
+.env.*
+!.env.example
+
+# Python cache files
 __pycache__/
 *.pyc
-.billwise/
+*.pyo
 
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Mac system files
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Local database files
+*.db
+*.sqlite3
